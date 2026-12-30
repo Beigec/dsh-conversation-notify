@@ -1,0 +1,7 @@
+# dsh-conversation-notify bundle patch
+#
+# 当本包被列入 profile 的 dsh.profile.bundles 时，profile boot 会自动合并本文件，
+# 把插件挂载进 cordis loader 树（与 dsh-desktop-monitor / dsh-better-sidebar 机制一致）。
+- insert:
+    - id: conversation-notify
+      name: 'dsh-conversation-notify'
